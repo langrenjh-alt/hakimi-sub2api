@@ -50,6 +50,7 @@ type UsageHandler struct {
 	apiKeyService  *service.APIKeyService
 	opsService     *service.OpsService
 	settingService *service.SettingService
+	traceIndex     *ccmaxIndex
 }
 
 // NewUsageHandler creates a new UsageHandler
